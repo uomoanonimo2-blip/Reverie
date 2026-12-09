@@ -4,6 +4,12 @@
 
 **Italiano** · [English](#english)
 
+<p align="center">
+  <img src="foto/home.png" width="32%" alt="Reverie">
+  <img src="foto/impostazioni.png" width="32%" alt="Impostazioni / Settings">
+  <img src="foto/handy.png" width="32%" alt="The Handy e Coyote">
+</p>
+
 Reverie è un'app di chat privata con personaggi guidati da un'intelligenza artificiale che gira **sul tuo PC**: niente abbonamenti, niente server esterni per le conversazioni.
 
 ### Cosa fa
