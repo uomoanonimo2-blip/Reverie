@@ -32,6 +32,9 @@ The installer downloads everything it needs. When it finishes, **Reverie** is on
 ### Privacy
 Conversations stay on your PC. It goes online only to download components during setup and for services you turn on (for example The Handy's official servers).
 
+### Feedback
+It's my first release, so any feedback is really welcome: bugs, ideas, what you like and what you don't. [Open an issue](../../issues) and let me know!
+
 ---
 
 © 2026 Iuston — All rights reserved.
