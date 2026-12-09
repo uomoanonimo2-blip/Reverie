@@ -13,8 +13,10 @@ Reverie is a private chat app with AI-driven characters running **on your own PC
 ### Features
 - Chat with characters, with voice and long-term memory.
 - Italian and English interface.
-- Connected toy support: **The Handy** (also in sync with videos), **DG-LAB Coyote 2.0/3.0**, audio e-stim, **Intiface** devices.
-- Speed and stroke limits set by you, STOP button always visible (also Esc).
+- Connected toy support: **The Handy**, **DG-LAB Coyote 2.0/3.0**, audio e-stim, **Intiface** devices.
+- **🎬 Follow video**: the Handy and e-stim devices move in sync with the videos in the chat, using an existing script or one generated from the video itself.
+- **💬 Follow chat**: the character controls the toys and learns what you like from your reactions.
+- Speed, stroke and intensity limits set by you, STOP button always visible (also Esc).
 
 ### Requirements
 - Windows 10 or 11, 64-bit.
