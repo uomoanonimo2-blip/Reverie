@@ -5,7 +5,7 @@
 **Italiano** · [English](#english)
 
 <p align="center">
-  <img src="foto/home.png" width="32%" alt="Reverie">
+  <img src="foto/schermata-iniziale.png" width="32%" alt="Reverie">
   <img src="foto/impostazioni.png" width="32%" alt="Impostazioni / Settings">
   <img src="foto/handy.png" width="32%" alt="The Handy e Coyote">
 </p>
